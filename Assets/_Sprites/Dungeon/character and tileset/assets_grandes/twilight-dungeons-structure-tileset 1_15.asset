@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: twilight-dungeons-structure-tileset 1_15
   m_EditorClassIdentifier: 
   m_Sprite: {fileID: 1318920245, guid: e09242d37ff5ece4598fceaf99220844, type: 3}
-  m_Color: {r: 0.7823234, g: 0.28595585, b: 0.9622642, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1
     e01: 0
